@@ -1,0 +1,17 @@
+# Python scripts (開発用のみ)
+*.py
+
+# Source files (開発用のみ)
+source_content.html
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

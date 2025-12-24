@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="建築施工図の日本語専門用語337語を収録。外国人エンジニア向けに英語説明とひらがなふりがな付き。13カテゴリーに分類された実用的な用語辞典。">
+<meta name="keywords" content="建築施工図,用語辞典,日本語,ふりがな,建築用語,Construction Dictionary,Japanese Engineering">
+<meta name="author" content="NARUKAWA Japanese Engineering Class">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="建築施工図 完全版用語辞典">
+<meta property="og:description" content="337の建築施工図専門用語を収録。外国人エンジニア向けの実用的な日英対訳辞典。">
+<meta property="og:type" content="website">
+<title>建築施工図 完全版用語辞典 | NARUKAWA Japanese Engineering Class</title>
+<style>
+:root{--blue:#00529b;--orange:#d35400}
+*{box-sizing:border-box}
+body{font-family:'Yu Gothic','Meiryo',sans-serif;line-height:1.7;color:#333;margin:0;background:#eef2f5}
+header{background:linear-gradient(135deg,#00529b,#0066cc);color:#fff;padding:20px 15px;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 15px rgba(0,0,0,0.3)}
+header .subtitle{font-size:1.1rem;margin:10px 0 5px;font-weight:600}
+header .producer{font-size:0.75rem;margin-top:10px;opacity:0.9;line-height:1.4}
+header h1{margin:0;font-size:1.5rem}
+header .sub{font-size:0.85rem;margin-top:8px;opacity:0.95}
+nav{background:#fff;padding:12px 10px;display:flex;overflow-x:auto;border-bottom:2px solid #ddd;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+nav a{color:var(--blue);text-decoration:none;padding:8px 16px;font-size:0.8rem;font-weight:bold;border-radius:20px;margin:0 4px;flex-shrink:0}
+nav a:hover{background:var(--blue);color:#fff}
+.container{padding:20px 15px;max-width:900px;margin:auto}
+.search{margin:20px 0;padding:18px;background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.search input{width:100%;padding:14px 18px;font-size:1.05rem;border:2px solid #ddd;border-radius:8px;outline:none}
+.search input:focus{border-color:var(--blue)}
+.note{background:#fff3cd;border-left:4px solid #ffc107;padding:12px 15px;margin:15px 0;border-radius:4px;font-size:0.9rem}
+.cat-section{margin-bottom:45px}
+.cat-title{color:#fff;font-size:1.4rem;margin:35px 0 20px;padding:12px 15px;background:linear-gradient(to right,var(--blue),#0066cc);border-radius:8px;font-weight:bold;box-shadow:0 2px 8px rgba(0,82,155,0.3)}
+.card{background:#fff;border-radius:12px;padding:20px;margin-bottom:16px;box-shadow:0 3px 8px rgba(0,0,0,0.08);border-left:6px solid var(--blue);transition:all 0.3s}
+.card:hover{box-shadow:0 6px 15px rgba(0,0,0,0.15);transform:translateY(-2px)}
+.cat-label{font-size:0.68rem;color:var(--blue);font-weight:bold;text-transform:uppercase;margin-bottom:8px}
+.term-jp{font-size:1.7rem;font-weight:bold;margin-bottom:5px;display:block;color:#222}
+.term-en{font-size:1.05rem;color:#555;font-style:italic;margin-bottom:12px;display:block;border-bottom:1px solid #e0e0e0;padding-bottom:8px}
+.desc{font-size:0.95rem;line-height:1.6;color:#444}
+ruby rt{font-size:0.5em;color:var(--orange)}
+footer{text-align:center;padding:35px 20px;background:#fff;border-top:2px solid #ddd;margin-top:60px;color:#666;font-size:0.9rem}
+@media (max-width:600px){
+header h1{font-size:1.1rem}
+header .subtitle{font-size:0.95rem}
+header .producer{font-size:0.7rem}
+.term-jp{font-size:1.4rem}
+.cat-title{font-size:1.1rem}
+nav{padding:10px 5px}
+nav a{padding:6px 12px;font-size:0.75rem}
+.card{padding:15px}
+.container{padding:15px 10px}
+}
+@media (max-width:400px){
+header h1{font-size:1rem}
+.term-jp{font-size:1.3rem}
+nav a{padding:5px 10px;font-size:0.7rem}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>NARUKAWA Japanese Engineering Class</h1>
+<div class="subtitle">建築施工図 完全版用語辞典</div>
+<div class="sub">Complete Construction Dictionary - 13 Categories | 337 Terms</div>
+<div class="producer">
+Produced by<br>
+<strong>NL-DG co.,ltd.</strong> & <strong>NARUKAWA co.,ltd.</strong>
+</div>
+</header>
+<nav>
+<a href="#DrawingStandards">Drawing Standards</a><a href="#TemporaryWorks">Temporary Works</a><a href="#StructuralWorks">Structural Works</a><a href="#FinishingWorks">Finishing Works</a><a href="#ElectricalWorks">Electrical Works</a><a href="#PlumbingWorks">Plumbing Works</a><a href="#HVACWorks">HVAC Works</a><a href="#MEPCoordination">MEP Coordination</a><a href="#SpecializedWorks">Specialized Works</a><a href="#SiteManagement">Site Management</a><a href="#Materials">Materials</a><a href="#ScaleLines">Scale & Lines</a><a href="#LegalStandards">Legal & Standards</a></nav>
+<div class="container">
+<div class="search">
+<input type="text" id="s" placeholder="用語を検索 Search (日本語・ひらがな・English)" onkeyup="search()" aria-label="用語検索">
+</div>
+<div class="note"><strong>使い方</strong> 検索ボックスで日本語、ひらがな、英語のいずれでも検索できます。337個の専門用語を収録。</div>
+<div class="cat-section"><h2 class="cat-title" id="DrawingStandards">Drawing Standards</h2><div class="card" data-term="施工図 せこうず Shop Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>施工図<rt>せこうず</rt></ruby></span>
+<span class="term-en">Shop Drawing</span>
+<div class="desc">Drawings created by contractors based on design drawings with detailed construction information.</div>
+</div><div class="card" data-term="設計図 せっけいず Design Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>設計図<rt>せっけいず</rt></ruby></span>
+<span class="term-en">Design Drawing</span>
+<div class="desc">Original drawings showing building purpose and usage (site plan, floor plan, elevation, etc.).</div>
+</div><div class="card" data-term="平面図 へいめんず Floor Plan">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>平面図<rt>へいめんず</rt></ruby></span>
+<span class="term-en">Floor Plan</span>
+<div class="desc">Drawing showing the building viewed from above.</div>
+</div><div class="card" data-term="断面図 だんめんず Section Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>断面図<rt>だんめんず</rt></ruby></span>
+<span class="term-en">Section Drawing</span>
+<div class="desc">Drawing showing the building cut vertically.</div>
+</div><div class="card" data-term="立面図 りつめんず Elevation Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>立面図<rt>りつめんず</rt></ruby></span>
+<span class="term-en">Elevation Drawing</span>
+<div class="desc">Drawing showing exterior appearance from the side.</div>
+</div><div class="card" data-term="配置図 はいちず Site Plan">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>配置図<rt>はいちず</rt></ruby></span>
+<span class="term-en">Site Plan</span>
+<div class="desc">Drawing showing building location on land.</div>
+</div><div class="card" data-term="平面詳細図 へいめんしょうさいず Detailed Floor Plan">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>平面詳細図<rt>へいめんしょうさいず</rt></ruby></span>
+<span class="term-en">Detailed Floor Plan</span>
+<div class="desc">Detailed drawings at scale 1/50 or 1/30 showing precise dimensions.</div>
+</div><div class="card" data-term="展開図 てんかいず Interior Elevation">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>展開図<rt>てんかいず</rt></ruby></span>
+<span class="term-en">Interior Elevation</span>
+<div class="desc">Drawing showing wall surfaces from room center.</div>
+</div><div class="card" data-term="天井伏図 てんじょうふせず Reflected Ceiling Plan">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>天井伏図<rt>てんじょうふせず</rt></ruby></span>
+<span class="term-en">Reflected Ceiling Plan</span>
+<div class="desc">Drawing looking up at ceiling showing lighting and HVAC.</div>
+</div><div class="card" data-term="総合図 そうごうず Coordination Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>総合図<rt>そうごうず</rt></ruby></span>
+<span class="term-en">Coordination Drawing</span>
+<div class="desc">Composite drawing overlaying all systems to check interferences.</div>
+</div><div class="card" data-term="竣工図 しゅんこうず As-built Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>竣工図<rt>しゅんこうず</rt></ruby></span>
+<span class="term-en">As-built Drawing</span>
+<div class="desc">Final drawings recording completed construction state.</div>
+</div><div class="card" data-term="通り芯 とおりしん Grid Line">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>通り芯<rt>とおりしん</rt></ruby></span>
+<span class="term-en">Grid Line</span>
+<div class="desc">Center reference lines for building positioning.</div>
+</div><div class="card" data-term="仕上げ表 しあげひょう Finishing Schedule">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>仕上げ表<rt>しあげひょう</rt></ruby></span>
+<span class="term-en">Finishing Schedule</span>
+<div class="desc">Table listing finishing materials by room.</div>
+</div><div class="card" data-term="基本設計図 きほんせっけいず Basic Design Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>基本設計図<rt>きほんせっけいず</rt></ruby></span>
+<span class="term-en">Basic Design Drawing</span>
+<div class="desc">Preliminary design drawings showing basic concept.</div>
+</div><div class="card" data-term="実施設計図 じっしせっけいず Detailed Design Drawing">
+<div class="cat-label">Drawing Standards</div>
+<span class="term-jp"><ruby>実施設計図<rt>じっしせっけいず</rt></ruby></span>
+<span class="term-en">Detailed Design Drawing</span>
+<div class="desc">Detailed design drawings for construction.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="TemporaryWorks">Temporary Works</h2><div class="card" data-term="仮設 かせつ Temporary Works">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>仮設<rt>かせつ</rt></ruby></span>
+<span class="term-en">Temporary Works</span>
+<div class="desc">Temporary facilities needed only during construction.</div>
+</div><div class="card" data-term="仮設計画図 かせつけいかくず Temporary Works Plan">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>仮設計画図<rt>かせつけいかくず</rt></ruby></span>
+<span class="term-en">Temporary Works Plan</span>
+<div class="desc">Plan drawings for safe and efficient construction.</div>
+</div><div class="card" data-term="総合仮設計画図 そうごうかせつけいかくず General Temporary Works Plan">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>総合仮設計画図<rt>そうごうかせつけいかくず</rt></ruby></span>
+<span class="term-en">General Temporary Works Plan</span>
+<div class="desc">Overall site plan including office, storage, crane positions.</div>
+</div><div class="card" data-term="仮囲い かりがこい Temporary Fence">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>仮囲い<rt>かりがこい</rt></ruby></span>
+<span class="term-en">Temporary Fence</span>
+<div class="desc">Fence around construction site for safety and security.</div>
+</div><div class="card" data-term="根切 ねぎり Excavation">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>根切<rt>ねぎり</rt></ruby></span>
+<span class="term-en">Excavation</span>
+<div class="desc">Digging soil to create underground portion of building.</div>
+</div><div class="card" data-term="根切計画図 ねぎりけいかくず Excavation Plan">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>根切計画図<rt>ねぎりけいかくず</rt></ruby></span>
+<span class="term-en">Excavation Plan</span>
+<div class="desc">Drawing showing excavation scope and depth.</div>
+</div><div class="card" data-term="山留 やまどめ Earth Retaining">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>山留<rt>やまどめ</rt></ruby></span>
+<span class="term-en">Earth Retaining</span>
+<div class="desc">Supporting wall to prevent soil collapse during excavation.</div>
+</div><div class="card" data-term="山留計画図 やまどめけいかくず Earth Retaining Plan">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>山留計画図<rt>やまどめけいかくず</rt></ruby></span>
+<span class="term-en">Earth Retaining Plan</span>
+<div class="desc">Drawing showing earth retaining method and support.</div>
+</div><div class="card" data-term="土留め工法 どどめこうほう Earth Retaining Method">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>土留め工法<rt>どどめこうほう</rt></ruby></span>
+<span class="term-en">Earth Retaining Method</span>
+<div class="desc">Method for retaining earth walls (strut, anchor, etc.).</div>
+</div><div class="card" data-term="外部足場 がいぶあしば External Scaffolding">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>外部足場<rt>がいぶあしば</rt></ruby></span>
+<span class="term-en">External Scaffolding</span>
+<div class="desc">Working platforms around building perimeter.</div>
+</div><div class="card" data-term="外部足場計画図 がいぶあしばけいかくず Scaffolding Plan">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>外部足場計画図<rt>がいぶあしばけいかくず</rt></ruby></span>
+<span class="term-en">Scaffolding Plan</span>
+<div class="desc">Drawing showing scaffolding layout and height.</div>
+</div><div class="card" data-term="型枠支保工計画図 かたわくしほこうけいかくず Formwork Shoring Plan">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>型枠支保工計画図<rt>かたわくしほこうけいかくず</rt></ruby></span>
+<span class="term-en">Formwork Shoring Plan</span>
+<div class="desc">Drawing showing formwork assembly and support.</div>
+</div><div class="card" data-term="朝顔 あさがお Fall Prevention Net">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>朝顔<rt>あさがお</rt></ruby></span>
+<span class="term-en">Fall Prevention Net</span>
+<div class="desc">Nets on scaffolding to prevent falling objects.</div>
+</div><div class="card" data-term="揚重機 ようじゅうき Crane">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>揚重機<rt>ようじゅうき</rt></ruby></span>
+<span class="term-en">Crane</span>
+<div class="desc">Machines to lift materials.</div>
+</div><div class="card" data-term="切梁 きりばり Strut">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>切梁<rt>きりばり</rt></ruby></span>
+<span class="term-en">Strut</span>
+<div class="desc">Horizontal support beams in earth retaining.</div>
+</div><div class="card" data-term="切梁支保工 きりばりしほこう Strut Shoring System">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>切梁支保工<rt>きりばりしほこう</rt></ruby></span>
+<span class="term-en">Strut Shoring System</span>
+<div class="desc">Earth retaining using horizontal struts.</div>
+</div><div class="card" data-term="腹起こし はらおこし Waling">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>腹起こし<rt>はらおこし</rt></ruby></span>
+<span class="term-en">Waling</span>
+<div class="desc">Horizontal members distributing earth pressure.</div>
+</div><div class="card" data-term="アンカー工法 あんかーこうほう Anchor Method">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>アンカー工法<rt>あんかーこうほう</rt></ruby></span>
+<span class="term-en">Anchor Method</span>
+<div class="desc">Ground anchoring system for earth retaining.</div>
+</div><div class="card" data-term="地下水処理 ちかすいしょり Groundwater Treatment">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>地下水処理<rt>ちかすいしょり</rt></ruby></span>
+<span class="term-en">Groundwater Treatment</span>
+<div class="desc">Methods for managing groundwater during excavation.</div>
+</div><div class="card" data-term="工事用道路 こうじようどうろ Construction Road">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>工事用道路<rt>こうじようどうろ</rt></ruby></span>
+<span class="term-en">Construction Road</span>
+<div class="desc">Temporary roads for construction vehicles.</div>
+</div><div class="card" data-term="資材置き場 しざいおきば Material Storage">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>資材置き場<rt>しざいおきば</rt></ruby></span>
+<span class="term-en">Material Storage</span>
+<div class="desc">Area for storing construction materials.</div>
+</div><div class="card" data-term="現場事務所 げんばじむしょ Site Office">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>現場事務所<rt>げんばじむしょ</rt></ruby></span>
+<span class="term-en">Site Office</span>
+<div class="desc">Temporary office at construction site.</div>
+</div><div class="card" data-term="休憩所 きゅうけいじょ Rest Area">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>休憩所<rt>きゅうけいじょ</rt></ruby></span>
+<span class="term-en">Rest Area</span>
+<div class="desc">Rest facility for workers.</div>
+</div><div class="card" data-term="枠組足場 わくぐみあしば Frame Scaffolding">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>枠組足場<rt>わくぐみあしば</rt></ruby></span>
+<span class="term-en">Frame Scaffolding</span>
+<div class="desc">Scaffolding using metal frames.</div>
+</div><div class="card" data-term="単管足場 たんかんあしば Single Pipe Scaffolding">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>単管足場<rt>たんかんあしば</rt></ruby></span>
+<span class="term-en">Single Pipe Scaffolding</span>
+<div class="desc">Scaffolding using single steel pipes.</div>
+</div><div class="card" data-term="安全ネット あんぜんねっと Safety Net">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>安全ネット<rt>あんぜんねっと</rt></ruby></span>
+<span class="term-en">Safety Net</span>
+<div class="desc">Protection nets to prevent falls.</div>
+</div><div class="card" data-term="養生シート ようじょうしーと Protection Sheet">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>養生シート<rt>ようじょうしーと</rt></ruby></span>
+<span class="term-en">Protection Sheet</span>
+<div class="desc">Sheets protecting work areas and preventing dust.</div>
+</div><div class="card" data-term="掘削範囲 くっさくはんい Excavation Scope">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>掘削範囲<rt>くっさくはんい</rt></ruby></span>
+<span class="term-en">Excavation Scope</span>
+<div class="desc">Area and depth to be excavated.</div>
+</div><div class="card" data-term="周辺建物 しゅうへんたてもの Adjacent Buildings">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>周辺建物<rt>しゅうへんたてもの</rt></ruby></span>
+<span class="term-en">Adjacent Buildings</span>
+<div class="desc">Buildings surrounding the construction site.</div>
+</div><div class="card" data-term="影響対策 えいきょうたいさく Impact Countermeasures">
+<div class="cat-label">Temporary Works</div>
+<span class="term-jp"><ruby>影響対策<rt>えいきょうたいさく</rt></ruby></span>
+<span class="term-en">Impact Countermeasures</span>
+<div class="desc">Measures to minimize impact on surroundings.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="StructuralWorks">Structural Works</h2><div class="card" data-term="躯体 くたい Structural Frame">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>躯体<rt>くたい</rt></ruby></span>
+<span class="term-en">Structural Frame</span>
+<div class="desc">Skeleton of building (columns, beams, walls, floors).</div>
+</div><div class="card" data-term="躯体図 くたいず Structural Frame Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>躯体図<rt>くたいず</rt></ruby></span>
+<span class="term-en">Structural Frame Drawing</span>
+<div class="desc">Drawings showing concrete and steel structure.</div>
+</div><div class="card" data-term="躯体断面 くたいだんめん Structural Section">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>躯体断面<rt>くたいだんめん</rt></ruby></span>
+<span class="term-en">Structural Section</span>
+<div class="desc">Cross-section of structural frame.</div>
+</div><div class="card" data-term="鉄筋 てっきん Rebar">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>鉄筋<rt>てっきん</rt></ruby></span>
+<span class="term-en">Rebar</span>
+<div class="desc">Steel bars inside concrete for reinforcement.</div>
+</div><div class="card" data-term="鉄筋加工図 てっきんかこうず Rebar Fabrication Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>鉄筋加工図<rt>てっきんかこうず</rt></ruby></span>
+<span class="term-en">Rebar Fabrication Drawing</span>
+<div class="desc">Drawing for cutting and bending rebar at factory.</div>
+</div><div class="card" data-term="配筋図 はいきんず Bar Arrangement Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>配筋図<rt>はいきんず</rt></ruby></span>
+<span class="term-en">Bar Arrangement Drawing</span>
+<div class="desc">Drawing showing how to arrange rebar on site.</div>
+</div><div class="card" data-term="配筋情報 はいきんじょうほう Reinforcement Information">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>配筋情報<rt>はいきんじょうほう</rt></ruby></span>
+<span class="term-en">Reinforcement Information</span>
+<div class="desc">Details of rebar size, spacing, and placement.</div>
+</div><div class="card" data-term="かぶり厚さ かぶりあつさ Concrete Cover">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>かぶり厚さ<rt>かぶりあつさ</rt></ruby></span>
+<span class="term-en">Concrete Cover</span>
+<div class="desc">Concrete thickness protecting rebar from rust (Foundation: 60mm+, Column/Beam: 40mm+, Slab/Wall: 30mm+).</div>
+</div><div class="card" data-term="定着長さ ていちゃくながさ Anchorage Length">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>定着長さ<rt>ていちゃくながさ</rt></ruby></span>
+<span class="term-en">Anchorage Length</span>
+<div class="desc">Length required for rebar to anchor in concrete.</div>
+</div><div class="card" data-term="継手 つぎて Joint">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>継手<rt>つぎて</rt></ruby></span>
+<span class="term-en">Joint</span>
+<div class="desc">Connection where rebars are joined.</div>
+</div><div class="card" data-term="重ね継手 かさねつぎて Lap Joint">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>重ね継手<rt>かさねつぎて</rt></ruby></span>
+<span class="term-en">Lap Joint</span>
+<div class="desc">Most common joint where bars overlap and are tied.</div>
+</div><div class="card" data-term="圧接継手 あっせつつぎて Gas Pressure Welding">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>圧接継手<rt>あっせつつぎて</rt></ruby></span>
+<span class="term-en">Gas Pressure Welding</span>
+<div class="desc">High-strength joint by welding rebars together.</div>
+</div><div class="card" data-term="機械式継手 きかいしきつぎて Mechanical Joint">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>機械式継手<rt>きかいしきつぎて</rt></ruby></span>
+<span class="term-en">Mechanical Joint</span>
+<div class="desc">Connection using mechanical couplers (threaded, grouted, etc.).</div>
+</div><div class="card" data-term="結束線 けっそくせん Tie Wire">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>結束線<rt>けっそくせん</rt></ruby></span>
+<span class="term-en">Tie Wire</span>
+<div class="desc">Wire for tying rebar together.</div>
+</div><div class="card" data-term="型枠 かたわく Formwork">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>型枠<rt>かたわく</rt></ruby></span>
+<span class="term-en">Formwork</span>
+<div class="desc">Mold for pouring concrete.</div>
+</div><div class="card" data-term="型枠図 かたわくず Formwork Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>型枠図<rt>かたわくず</rt></ruby></span>
+<span class="term-en">Formwork Drawing</span>
+<div class="desc">Drawing showing formwork assembly method.</div>
+</div><div class="card" data-term="型枠組立 かたわくくみたて Formwork Assembly">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>型枠組立<rt>かたわくくみたて</rt></ruby></span>
+<span class="term-en">Formwork Assembly</span>
+<div class="desc">Process of assembling formwork.</div>
+</div><div class="card" data-term="型枠解体 かたわくかいたい Formwork Removal">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>型枠解体<rt>かたわくかいたい</rt></ruby></span>
+<span class="term-en">Formwork Removal</span>
+<div class="desc">Process of removing formwork after concrete cures.</div>
+</div><div class="card" data-term="支保工 しほこう Shoring">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>支保工<rt>しほこう</rt></ruby></span>
+<span class="term-en">Shoring</span>
+<div class="desc">Props to hold formwork in place.</div>
+</div><div class="card" data-term="せき板 せきいた Sheathing Panel">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>せき板<rt>せきいた</rt></ruby></span>
+<span class="term-en">Sheathing Panel</span>
+<div class="desc">Plywood panels in direct contact with concrete.</div>
+</div><div class="card" data-term="根太 ねだ Joist">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>根太<rt>ねだ</rt></ruby></span>
+<span class="term-en">Joist</span>
+<div class="desc">Beams supporting sheathing panels.</div>
+</div><div class="card" data-term="大引き おおびき Girder">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>大引き<rt>おおびき</rt></ruby></span>
+<span class="term-en">Girder</span>
+<div class="desc">Large beams supporting joists.</div>
+</div><div class="card" data-term="パイプサポート ぱいぷさぽーと Pipe Support">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>パイプサポート<rt>ぱいぷさぽーと</rt></ruby></span>
+<span class="term-en">Pipe Support</span>
+<div class="desc">Adjustable steel pipe supporting formwork from below.</div>
+</div><div class="card" data-term="打設 だせつ Concrete Pouring">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>打設<rt>だせつ</rt></ruby></span>
+<span class="term-en">Concrete Pouring</span>
+<div class="desc">Pouring concrete into formwork.</div>
+</div><div class="card" data-term="打継ぎ うちつぎ Construction Joint">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>打継ぎ<rt>うちつぎ</rt></ruby></span>
+<span class="term-en">Construction Joint</span>
+<div class="desc">Joint where concrete is poured in separate batches.</div>
+</div><div class="card" data-term="打継ぎ位置 うちつぎいち Construction Joint Location">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>打継ぎ位置<rt>うちつぎいち</rt></ruby></span>
+<span class="term-en">Construction Joint Location</span>
+<div class="desc">Planned location for construction joints.</div>
+</div><div class="card" data-term="コールドジョイント こーるどじょいんと Cold Joint">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>コールドジョイント<rt>こーるどじょいんと</rt></ruby></span>
+<span class="term-en">Cold Joint</span>
+<div class="desc">Unwanted gap when new concrete is poured after previous batch has set (defect to prevent).</div>
+</div><div class="card" data-term="スランプ すらんぷ Slump">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>スランプ<rt>すらんぷ</rt></ruby></span>
+<span class="term-en">Slump</span>
+<div class="desc">Measure of concrete workability/consistency; higher values mean softer concrete.</div>
+</div><div class="card" data-term="スランプ試験 すらんぷしけん Slump Test">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>スランプ試験<rt>すらんぷしけん</rt></ruby></span>
+<span class="term-en">Slump Test</span>
+<div class="desc">Quality control test using 30cm cone to measure concrete consistency.</div>
+</div><div class="card" data-term="スランプコーン すらんぷこーん Slump Cone">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>スランプコーン<rt>すらんぷこーん</rt></ruby></span>
+<span class="term-en">Slump Cone</span>
+<div class="desc">30cm high metal cone used for slump testing.</div>
+</div><div class="card" data-term="基礎 きそ Foundation">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>基礎<rt>きそ</rt></ruby></span>
+<span class="term-en">Foundation</span>
+<div class="desc">Lowest structure supporting the building.</div>
+</div><div class="card" data-term="基礎伏図 きそふせず Foundation Plan">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>基礎伏図<rt>きそふせず</rt></ruby></span>
+<span class="term-en">Foundation Plan</span>
+<div class="desc">Layout of foundations viewed from above showing shape and dimensions.</div>
+</div><div class="card" data-term="基礎の形状 きそのけいじょう Foundation Shape">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>基礎の形状<rt>きそのけいじょう</rt></ruby></span>
+<span class="term-en">Foundation Shape</span>
+<div class="desc">Configuration of foundation elements.</div>
+</div><div class="card" data-term="杭 くい Pile">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>杭<rt>くい</rt></ruby></span>
+<span class="term-en">Pile</span>
+<div class="desc">Deep foundation element driven or cast into ground.</div>
+</div><div class="card" data-term="杭伏図 くいふせず Pile Layout Plan">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>杭伏図<rt>くいふせず</rt></ruby></span>
+<span class="term-en">Pile Layout Plan</span>
+<div class="desc">Drawing showing pile positions and specifications.</div>
+</div><div class="card" data-term="基礎杭 きそぐい Foundation Pile">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>基礎杭<rt>きそぐい</rt></ruby></span>
+<span class="term-en">Foundation Pile</span>
+<div class="desc">Piles supporting the foundation.</div>
+</div><div class="card" data-term="梁 はり Beam">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>梁<rt>はり</rt></ruby></span>
+<span class="term-en">Beam</span>
+<div class="desc">Horizontal structural member spanning between columns.</div>
+</div><div class="card" data-term="大梁 おおばり Girder">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>大梁<rt>おおばり</rt></ruby></span>
+<span class="term-en">Girder</span>
+<div class="desc">Main beam denoted as G in drawings.</div>
+</div><div class="card" data-term="小梁 こばり Beam">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>小梁<rt>こばり</rt></ruby></span>
+<span class="term-en">Beam</span>
+<div class="desc">Secondary beam denoted as B in drawings.</div>
+</div><div class="card" data-term="基礎梁 きそばり Foundation Beam">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>基礎梁<rt>きそばり</rt></ruby></span>
+<span class="term-en">Foundation Beam</span>
+<div class="desc">Beam in foundation denoted as FB.</div>
+</div><div class="card" data-term="地中梁 ちちゅうばり Underground Beam">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>地中梁<rt>ちちゅうばり</rt></ruby></span>
+<span class="term-en">Underground Beam</span>
+<div class="desc">Beam buried underground connecting foundations.</div>
+</div><div class="card" data-term="梁符号 はりふごう Beam Symbol">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>梁符号<rt>はりふごう</rt></ruby></span>
+<span class="term-en">Beam Symbol</span>
+<div class="desc">Code identifying beam (e.g., 2G1 375x700 = 2F Girder #1, 375mm wide x 700mm deep).</div>
+</div><div class="card" data-term="梁せい はりせい Beam Depth">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>梁せい<rt>はりせい</rt></ruby></span>
+<span class="term-en">Beam Depth</span>
+<div class="desc">Height/depth of beam cross-section.</div>
+</div><div class="card" data-term="柱 はしら Column">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>柱<rt>はしら</rt></ruby></span>
+<span class="term-en">Column</span>
+<div class="desc">Vertical structural member denoted as C.</div>
+</div><div class="card" data-term="柱符号 はしらふごう Column Symbol">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>柱符号<rt>はしらふごう</rt></ruby></span>
+<span class="term-en">Column Symbol</span>
+<div class="desc">Code identifying column size and location.</div>
+</div><div class="card" data-term="スラブ すらぶ Slab">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>スラブ<rt>すらぶ</rt></ruby></span>
+<span class="term-en">Slab</span>
+<div class="desc">Concrete floor plate denoted as S.</div>
+</div><div class="card" data-term="スラブ符号 すらぶふごう Slab Symbol">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>スラブ符号<rt>すらぶふごう</rt></ruby></span>
+<span class="term-en">Slab Symbol</span>
+<div class="desc">Code for slab (e.g., S150-30 = 150mm thick, FL-30mm).</div>
+</div><div class="card" data-term="階段 かいだん Stair">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>階段<rt>かいだん</rt></ruby></span>
+<span class="term-en">Stair</span>
+<div class="desc">Staircase structure.</div>
+</div><div class="card" data-term="階段躯体図 かいだんくたいず Stair Structure Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>階段躯体図<rt>かいだんくたいず</rt></ruby></span>
+<span class="term-en">Stair Structure Drawing</span>
+<div class="desc">Detailed structural drawing of stairs with riser, tread, and reinforcement.</div>
+</div><div class="card" data-term="立上がり たちあがり Wall/Upstand">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>立上がり<rt>たちあがり</rt></ruby></span>
+<span class="term-en">Wall/Upstand</span>
+<div class="desc">Vertical element rising from slab.</div>
+</div><div class="card" data-term="立上がり躯体図 たちあがりくたいず Wall Frame Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>立上がり躯体図<rt>たちあがりくたいず</rt></ruby></span>
+<span class="term-en">Wall Frame Drawing</span>
+<div class="desc">Detailed drawings of walls, columns, and beams.</div>
+</div><div class="card" data-term="セパレーター せぱれーたー Separator">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>セパレーター<rt>せぱれーたー</rt></ruby></span>
+<span class="term-en">Separator</span>
+<div class="desc">Metal spacer maintaining distance between formwork panels.</div>
+</div><div class="card" data-term="目地 めじ Joint">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>目地<rt>めじ</rt></ruby></span>
+<span class="term-en">Joint</span>
+<div class="desc">Gap or seam between construction elements.</div>
+</div><div class="card" data-term="貫通穴 かんつうあな Penetration Hole">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>貫通穴<rt>かんつうあな</rt></ruby></span>
+<span class="term-en">Penetration Hole</span>
+<div class="desc">Opening through structural elements for pipes/ducts.</div>
+</div><div class="card" data-term="構造図 こうぞうず Structural Drawing">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>構造図<rt>こうぞうず</rt></ruby></span>
+<span class="term-en">Structural Drawing</span>
+<div class="desc">Drawings showing structural design by structural engineer.</div>
+</div><div class="card" data-term="断面寸法 だんめんすんぽう Cross-Section Dimension">
+<div class="cat-label">Structural Works</div>
+<span class="term-jp"><ruby>断面寸法<rt>だんめんすんぽう</rt></ruby></span>
+<span class="term-en">Cross-Section Dimension</span>
+<div class="desc">Dimensions of structural element cross-sections.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="FinishingWorks">Finishing Works</h2><div class="card" data-term="仕上げ しあげ Finishing">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>仕上げ<rt>しあげ</rt></ruby></span>
+<span class="term-en">Finishing</span>
+<div class="desc">Final surface decoration (painting, tiles, wallpaper).</div>
+</div><div class="card" data-term="納まり おさまり Detail">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>納まり<rt>おさまり</rt></ruby></span>
+<span class="term-en">Detail</span>
+<div class="desc">Junction between different materials; critical for aesthetics and function.</div>
+</div><div class="card" data-term="建具 たてぐ Joinery">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>建具<rt>たてぐ</rt></ruby></span>
+<span class="term-en">Joinery</span>
+<div class="desc">Doors, windows, and sashes.</div>
+</div><div class="card" data-term="建具製作図 たてぐせいさくず Joinery Shop Drawing">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>建具製作図<rt>たてぐせいさくず</rt></ruby></span>
+<span class="term-en">Joinery Shop Drawing</span>
+<div class="desc">Detailed drawings for door/window manufacturing.</div>
+</div><div class="card" data-term="建具開口 たてぐかいこう Joinery Opening">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>建具開口<rt>たてぐかいこう</rt></ruby></span>
+<span class="term-en">Joinery Opening</span>
+<div class="desc">Opening for doors and windows.</div>
+</div><div class="card" data-term="建具開口寸法 たてぐかいこうすんぽう Joinery Opening Dimension">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>建具開口寸法<rt>たてぐかいこうすんぽう</rt></ruby></span>
+<span class="term-en">Joinery Opening Dimension</span>
+<div class="desc">Dimensions of door/window openings (e.g., SD1 +2065/2095/-30).</div>
+</div><div class="card" data-term="巾木 はばき Baseboard">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>巾木<rt>はばき</rt></ruby></span>
+<span class="term-en">Baseboard</span>
+<div class="desc">Member at wall-floor junction.</div>
+</div><div class="card" data-term="廻り縁 まわりぶち Crown Molding">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>廻り縁<rt>まわりぶち</rt></ruby></span>
+<span class="term-en">Crown Molding</span>
+<div class="desc">Member at wall-ceiling junction.</div>
+</div><div class="card" data-term="タイル たいる Tile">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>タイル<rt>たいる</rt></ruby></span>
+<span class="term-en">Tile</span>
+<div class="desc">Ceramic or stone tile for walls/floors.</div>
+</div><div class="card" data-term="タイル割付 たいるわりつけ Tile Layout">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>タイル割付<rt>たいるわりつけ</rt></ruby></span>
+<span class="term-en">Tile Layout</span>
+<div class="desc">Planning tile arrangement for aesthetics.</div>
+</div><div class="card" data-term="タイル割付図 たいるわりつけず Tile Layout Drawing">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>タイル割付図<rt>たいるわりつけず</rt></ruby></span>
+<span class="term-en">Tile Layout Drawing</span>
+<div class="desc">Detailed tile placement drawing showing pattern and cut tiles.</div>
+</div><div class="card" data-term="外壁タイル割付図 がいへきたいるわりつけず Exterior Tile Layout">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>外壁タイル割付図<rt>がいへきたいるわりつけず</rt></ruby></span>
+<span class="term-en">Exterior Tile Layout</span>
+<div class="desc">Tile layout drawing for exterior walls.</div>
+</div><div class="card" data-term="小口タイル こぐちたいる Cut Tile">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>小口タイル<rt>こぐちたいる</rt></ruby></span>
+<span class="term-en">Cut Tile</span>
+<div class="desc">Partial tiles to fill gaps; should be placed in inconspicuous locations.</div>
+</div><div class="card" data-term="縦目地 たてめじ Vertical Joint">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>縦目地<rt>たてめじ</rt></ruby></span>
+<span class="term-en">Vertical Joint</span>
+<div class="desc">Vertical joint lines between tiles.</div>
+</div><div class="card" data-term="横目地 よこめじ Horizontal Joint">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>横目地<rt>よこめじ</rt></ruby></span>
+<span class="term-en">Horizontal Joint</span>
+<div class="desc">Horizontal joint lines between tiles.</div>
+</div><div class="card" data-term="蹴上げ けあげ Riser">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>蹴上げ<rt>けあげ</rt></ruby></span>
+<span class="term-en">Riser</span>
+<div class="desc">Stair step height (max 230mm per building code).</div>
+</div><div class="card" data-term="踏面 ふみづら Tread">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>踏面<rt>ふみづら</rt></ruby></span>
+<span class="term-en">Tread</span>
+<div class="desc">Stair step depth (min 150mm per building code).</div>
+</div><div class="card" data-term="笠木 かさぎ Coping">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>笠木<rt>かさぎ</rt></ruby></span>
+<span class="term-en">Coping</span>
+<div class="desc">Cap on parapets or handrails.</div>
+</div><div class="card" data-term="外壁 がいへき External Wall">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>外壁<rt>がいへき</rt></ruby></span>
+<span class="term-en">External Wall</span>
+<div class="desc">Outer walls of building.</div>
+</div><div class="card" data-term="内壁 ないへき Internal Wall">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>内壁<rt>ないへき</rt></ruby></span>
+<span class="term-en">Internal Wall</span>
+<div class="desc">Interior walls.</div>
+</div><div class="card" data-term="見切り みきり Edge Trim">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>見切り<rt>みきり</rt></ruby></span>
+<span class="term-en">Edge Trim</span>
+<div class="desc">Material separating different finishes.</div>
+</div><div class="card" data-term="見切り材 みきりざい Trim Material">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>見切り材<rt>みきりざい</rt></ruby></span>
+<span class="term-en">Trim Material</span>
+<div class="desc">Material creating clean transition between finishes.</div>
+</div><div class="card" data-term="伸縮目地 しんしゅくめじ Expansion Joint">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>伸縮目地<rt>しんしゅくめじ</rt></ruby></span>
+<span class="term-en">Expansion Joint</span>
+<div class="desc">Joint allowing for thermal expansion and contraction.</div>
+</div><div class="card" data-term="ムーブメントジョイント むーぶめんとじょいんと Movement Joint">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>ムーブメントジョイント<rt>むーぶめんとじょいんと</rt></ruby></span>
+<span class="term-en">Movement Joint</span>
+<div class="desc">Joint accommodating structural or thermal movement.</div>
+</div><div class="card" data-term="役物 やくもの Special Unit">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>役物<rt>やくもの</rt></ruby></span>
+<span class="term-en">Special Unit</span>
+<div class="desc">Special shaped components.</div>
+</div><div class="card" data-term="役物タイル やくものたいる Special Tile">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>役物タイル<rt>やくものたいる</rt></ruby></span>
+<span class="term-en">Special Tile</span>
+<div class="desc">Specially shaped tiles for corners and edges.</div>
+</div><div class="card" data-term="出隅 ですみ External Corner">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>出隅<rt>ですみ</rt></ruby></span>
+<span class="term-en">External Corner</span>
+<div class="desc">Outer corner where two walls meet.</div>
+</div><div class="card" data-term="入隅 いりすみ Internal Corner">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>入隅<rt>いりすみ</rt></ruby></span>
+<span class="term-en">Internal Corner</span>
+<div class="desc">Inner corner where two walls meet.</div>
+</div><div class="card" data-term="サッシ さっし Window Sash">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>サッシ<rt>さっし</rt></ruby></span>
+<span class="term-en">Window Sash</span>
+<div class="desc">Window frame, typically aluminum (AW).</div>
+</div><div class="card" data-term="アルミサッシ あるみさっし Aluminum Sash">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>アルミサッシ<rt>あるみさっし</rt></ruby></span>
+<span class="term-en">Aluminum Sash</span>
+<div class="desc">Aluminum window frame (AW).</div>
+</div><div class="card" data-term="スチールドア すちーるどあ Steel Door">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>スチールドア<rt>すちーるどあ</rt></ruby></span>
+<span class="term-en">Steel Door</span>
+<div class="desc">Steel door (SD).</div>
+</div><div class="card" data-term="開口寸法 かいこうすんぽう Opening Dimension">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>開口寸法<rt>かいこうすんぽう</rt></ruby></span>
+<span class="term-en">Opening Dimension</span>
+<div class="desc">Size of door/window openings.</div>
+</div><div class="card" data-term="下がり天井 さがりてんじょう Dropped Ceiling">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>下がり天井<rt>さがりてんじょう</rt></ruby></span>
+<span class="term-en">Dropped Ceiling</span>
+<div class="desc">Ceiling section lower than main ceiling to hide beams.</div>
+</div><div class="card" data-term="造作 ぞうさく Millwork">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>造作<rt>ぞうさく</rt></ruby></span>
+<span class="term-en">Millwork</span>
+<div class="desc">Custom carpentry work.</div>
+</div><div class="card" data-term="造作家具 ぞうさくかぐ Built-in Furniture">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>造作家具<rt>ぞうさくかぐ</rt></ruby></span>
+<span class="term-en">Built-in Furniture</span>
+<div class="desc">Custom-built furniture, shelves, and cabinetry.</div>
+</div><div class="card" data-term="壁仕上げ かべしあげ Wall Finishing">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>壁仕上げ<rt>かべしあげ</rt></ruby></span>
+<span class="term-en">Wall Finishing</span>
+<div class="desc">Final wall surface treatment.</div>
+</div><div class="card" data-term="床仕上げ ゆかしあげ Floor Finishing">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>床仕上げ<rt>ゆかしあげ</rt></ruby></span>
+<span class="term-en">Floor Finishing</span>
+<div class="desc">Final floor surface material.</div>
+</div><div class="card" data-term="天井仕上げ てんじょうしあげ Ceiling Finishing">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>天井仕上げ<rt>てんじょうしあげ</rt></ruby></span>
+<span class="term-en">Ceiling Finishing</span>
+<div class="desc">Final ceiling surface material.</div>
+</div><div class="card" data-term="クロス くろす Wallpaper">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>クロス<rt>くろす</rt></ruby></span>
+<span class="term-en">Wallpaper</span>
+<div class="desc">Decorative wall covering material.</div>
+</div><div class="card" data-term="塗装 とそう Painting">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>塗装<rt>とそう</rt></ruby></span>
+<span class="term-en">Painting</span>
+<div class="desc">Application of paint to surfaces.</div>
+</div><div class="card" data-term="仕上げ材料 しあげざいりょう Finishing Material">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>仕上げ材料<rt>しあげざいりょう</rt></ruby></span>
+<span class="term-en">Finishing Material</span>
+<div class="desc">Final surface materials.</div>
+</div><div class="card" data-term="仕上げ厚さ しあげあつさ Finishing Thickness">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>仕上げ厚さ<rt>しあげあつさ</rt></ruby></span>
+<span class="term-en">Finishing Thickness</span>
+<div class="desc">Thickness from structural surface to finished surface.</div>
+</div><div class="card" data-term="開き方向 ひらきほうこう Opening Direction">
+<div class="cat-label">Finishing Works</div>
+<span class="term-jp"><ruby>開き方向<rt>ひらきほうこう</rt></ruby></span>
+<span class="term-en">Opening Direction</span>
+<div class="desc">Direction doors or windows open.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="ElectricalWorks">Electrical Works</h2><div class="card" data-term="電気設備 でんきせつび Electrical Work">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>電気設備<rt>でんきせつび</rt></ruby></span>
+<span class="term-en">Electrical Work</span>
+<div class="desc">Electrical systems including lighting and outlets.</div>
+</div><div class="card" data-term="電気設備図 でんきせつびず Electrical Drawing">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>電気設備図<rt>でんきせつびず</rt></ruby></span>
+<span class="term-en">Electrical Drawing</span>
+<div class="desc">Drawings showing electrical layout and wiring.</div>
+</div><div class="card" data-term="配線図 はいせんず Wiring Diagram">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>配線図<rt>はいせんず</rt></ruby></span>
+<span class="term-en">Wiring Diagram</span>
+<div class="desc">Drawing showing electrical wiring routes.</div>
+</div><div class="card" data-term="単線結線図 たんせんけっせんず Single-Line Diagram">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>単線結線図<rt>たんせんけっせんず</rt></ruby></span>
+<span class="term-en">Single-Line Diagram</span>
+<div class="desc">Simplified electrical diagram for panels.</div>
+</div><div class="card" data-term="配電盤 はいでんばん Distribution Panel">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>配電盤<rt>はいでんばん</rt></ruby></span>
+<span class="term-en">Distribution Panel</span>
+<div class="desc">Main electrical panel distributing power.</div>
+</div><div class="card" data-term="分電盤 ぶんでんばん Distribution Board">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>分電盤<rt>ぶんでんばん</rt></ruby></span>
+<span class="term-en">Distribution Board</span>
+<div class="desc">Sub-panel distributing power to circuits.</div>
+</div><div class="card" data-term="制御盤 せいぎょばん Control Panel">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>制御盤<rt>せいぎょばん</rt></ruby></span>
+<span class="term-en">Control Panel</span>
+<div class="desc">Panel controlling equipment and systems.</div>
+</div><div class="card" data-term="照明器具 しょうめいきぐ Lighting Fixture">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>照明器具<rt>しょうめいきぐ</rt></ruby></span>
+<span class="term-en">Lighting Fixture</span>
+<div class="desc">Light fixtures and lamps.</div>
+</div><div class="card" data-term="白熱灯 はくねつとう Incandescent Light">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>白熱灯<rt>はくねつとう</rt></ruby></span>
+<span class="term-en">Incandescent Light</span>
+<div class="desc">Incandescent bulb including downlights.</div>
+</div><div class="card" data-term="ダウンライト だうんらいと Downlight">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>ダウンライト<rt>だうんらいと</rt></ruby></span>
+<span class="term-en">Downlight</span>
+<div class="desc">Recessed ceiling light fixture.</div>
+</div><div class="card" data-term="蛍光灯 けいこうとう Fluorescent Light">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>蛍光灯<rt>けいこうとう</rt></ruby></span>
+<span class="term-en">Fluorescent Light</span>
+<div class="desc">Fluorescent tube lighting.</div>
+</div><div class="card" data-term="ベースライト べーすらいと Base Light">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>ベースライト<rt>べーすらいと</rt></ruby></span>
+<span class="term-en">Base Light</span>
+<div class="desc">Basic ceiling-mounted fluorescent fixture.</div>
+</div><div class="card" data-term="誘導灯 ゆうどうとう Exit Sign">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>誘導灯<rt>ゆうどうとう</rt></ruby></span>
+<span class="term-en">Exit Sign</span>
+<div class="desc">Emergency exit and evacuation lighting.</div>
+</div><div class="card" data-term="コンセント こんせんと Outlet">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>コンセント<rt>こんせんと</rt></ruby></span>
+<span class="term-en">Outlet</span>
+<div class="desc">Electrical outlet for plugging in devices.</div>
+</div><div class="card" data-term="壁付コンセント かべつきこんせんと Wall Outlet">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>壁付コンセント<rt>かべつきこんせんと</rt></ruby></span>
+<span class="term-en">Wall Outlet</span>
+<div class="desc">Outlet mounted on wall.</div>
+</div><div class="card" data-term="床付コンセント ゆかつきこんせんと Floor Outlet">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>床付コンセント<rt>ゆかつきこんせんと</rt></ruby></span>
+<span class="term-en">Floor Outlet</span>
+<div class="desc">Outlet mounted in floor.</div>
+</div><div class="card" data-term="防水コンセント ぼうすいこんせんと Waterproof Outlet">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>防水コンセント<rt>ぼうすいこんせんと</rt></ruby></span>
+<span class="term-en">Waterproof Outlet</span>
+<div class="desc">Outlet for wet locations (WP).</div>
+</div><div class="card" data-term="スイッチ すいっち Switch">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>スイッチ<rt>すいっち</rt></ruby></span>
+<span class="term-en">Switch</span>
+<div class="desc">Electrical switch for controlling lights.</div>
+</div><div class="card" data-term="点滅器 てんめつき Switch">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>点滅器<rt>てんめつき</rt></ruby></span>
+<span class="term-en">Switch</span>
+<div class="desc">Light switch (Japanese term).</div>
+</div><div class="card" data-term="三路スイッチ さんろすいっち 3-way Switch">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>三路スイッチ<rt>さんろすいっち</rt></ruby></span>
+<span class="term-en">3-way Switch</span>
+<div class="desc">Switch allowing control from two locations.</div>
+</div><div class="card" data-term="受変電設備 じゅへんでんせつび Transformer Switchgear">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>受変電設備<rt>じゅへんでんせつび</rt></ruby></span>
+<span class="term-en">Transformer Switchgear</span>
+<div class="desc">Equipment for receiving and transforming electrical power.</div>
+</div><div class="card" data-term="弱電 じゃくでん Low Voltage">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>弱電<rt>じゃくでん</rt></ruby></span>
+<span class="term-en">Low Voltage</span>
+<div class="desc">Low voltage systems (phone, LAN, security).</div>
+</div><div class="card" data-term="配線 はいせん Wiring">
+<div class="cat-label">Electrical Works</div>
+<span class="term-jp"><ruby>配線<rt>はいせん</rt></ruby></span>
+<span class="term-en">Wiring</span>
+<div class="desc">Electrical wire routing.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="PlumbingWorks">Plumbing Works</h2><div class="card" data-term="給排水衛生設備 きゅうはいすいえいせいせつび Plumbing Work">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>給排水衛生設備<rt>きゅうはいすいえいせいせつび</rt></ruby></span>
+<span class="term-en">Plumbing Work</span>
+<div class="desc">Water supply, drainage, and sanitary fixture systems.</div>
+</div><div class="card" data-term="給排水設備図 きゅうはいすいせつびず Plumbing Drawing">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>給排水設備図<rt>きゅうはいすいせつびず</rt></ruby></span>
+<span class="term-en">Plumbing Drawing</span>
+<div class="desc">Drawings showing water supply and drainage systems.</div>
+</div><div class="card" data-term="給水管 きゅうすいかん Water Supply Pipe">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>給水管<rt>きゅうすいかん</rt></ruby></span>
+<span class="term-en">Water Supply Pipe</span>
+<div class="desc">Pipe supplying potable water (denoted W).</div>
+</div><div class="card" data-term="給湯管 きゅうとうかん Hot Water Pipe">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>給湯管<rt>きゅうとうかん</rt></ruby></span>
+<span class="term-en">Hot Water Pipe</span>
+<div class="desc">Pipe supplying hot water (denoted H).</div>
+</div><div class="card" data-term="排水管 はいすいかん Drainage Pipe">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>排水管<rt>はいすいかん</rt></ruby></span>
+<span class="term-en">Drainage Pipe</span>
+<div class="desc">Pipe for gray water drainage (denoted D).</div>
+</div><div class="card" data-term="雑排水 ざつはいすい Gray Water">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>雑排水<rt>ざつはいすい</rt></ruby></span>
+<span class="term-en">Gray Water</span>
+<div class="desc">Wastewater from sinks, showers (not toilets).</div>
+</div><div class="card" data-term="汚水管 おすいかん Sewage Pipe">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>汚水管<rt>おすいかん</rt></ruby></span>
+<span class="term-en">Sewage Pipe</span>
+<div class="desc">Pipe for black water/sewage from toilets (denoted S).</div>
+</div><div class="card" data-term="通気管 つうきかん Vent Pipe">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>通気管<rt>つうきかん</rt></ruby></span>
+<span class="term-en">Vent Pipe</span>
+<div class="desc">Ventilation for drainage system to prevent siphoning (denoted V).</div>
+</div><div class="card" data-term="勾配 こうばい Slope">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>勾配<rt>こうばい</rt></ruby></span>
+<span class="term-en">Slope</span>
+<div class="desc">Incline for drainage flow. Standards: dia 65mm≤1/50, dia 75-100mm≤1/100, dia 125mm+≤1/150.</div>
+</div><div class="card" data-term="排水勾配 はいすいこうばい Drainage Slope">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>排水勾配<rt>はいすいこうばい</rt></ruby></span>
+<span class="term-en">Drainage Slope</span>
+<div class="desc">Slope required for proper drainage flow.</div>
+</div><div class="card" data-term="管径 かんけい Pipe Diameter">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>管径<rt>かんけい</rt></ruby></span>
+<span class="term-en">Pipe Diameter</span>
+<div class="desc">Diameter of pipes (65mm, 75mm, 100mm, 125mm, etc.).</div>
+</div><div class="card" data-term="仕切弁 しきりべん Gate Valve">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>仕切弁<rt>しきりべん</rt></ruby></span>
+<span class="term-en">Gate Valve</span>
+<div class="desc">Valve for shutting off water flow.</div>
+</div><div class="card" data-term="ゲート弁 げーとべん Gate Valve">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>ゲート弁<rt>げーとべん</rt></ruby></span>
+<span class="term-en">Gate Valve</span>
+<div class="desc">Valve for shut-off (same as shikiribe).</div>
+</div><div class="card" data-term="逆止弁 ぎゃくしべん Check Valve">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>逆止弁<rt>ぎゃくしべん</rt></ruby></span>
+<span class="term-en">Check Valve</span>
+<div class="desc">Valve preventing backflow of water.</div>
+</div><div class="card" data-term="チャッキ弁 ちゃっきべん Check Valve">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>チャッキ弁<rt>ちゃっきべん</rt></ruby></span>
+<span class="term-en">Check Valve</span>
+<div class="desc">Another name for check valve.</div>
+</div><div class="card" data-term="ルーフドレーン るーふどれーん Roof Drain">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>ルーフドレーン<rt>るーふどれーん</rt></ruby></span>
+<span class="term-en">Roof Drain</span>
+<div class="desc">Drainage fixture on rooftops.</div>
+</div><div class="card" data-term="衛生器具 えいせいきぐ Sanitary Fixture">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>衛生器具<rt>えいせいきぐ</rt></ruby></span>
+<span class="term-en">Sanitary Fixture</span>
+<div class="desc">Plumbing fixtures: toilets, sinks, lavatories.</div>
+</div><div class="card" data-term="トイレ といれ Toilet">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>トイレ<rt>といれ</rt></ruby></span>
+<span class="term-en">Toilet</span>
+<div class="desc">Toilet fixture.</div>
+</div><div class="card" data-term="洗面台 せんめんだい Lavatory">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>洗面台<rt>せんめんだい</rt></ruby></span>
+<span class="term-en">Lavatory</span>
+<div class="desc">Washbasin/sink.</div>
+</div><div class="card" data-term="キッチン きっちん Kitchen">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>キッチン<rt>きっちん</rt></ruby></span>
+<span class="term-en">Kitchen</span>
+<div class="desc">Kitchen with sink and fixtures.</div>
+</div><div class="card" data-term="配管 はいかん Piping">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>配管<rt>はいかん</rt></ruby></span>
+<span class="term-en">Piping</span>
+<div class="desc">Installation and routing of pipes.</div>
+</div><div class="card" data-term="ガス がす Gas">
+<div class="cat-label">Plumbing Works</div>
+<span class="term-jp"><ruby>ガス<rt>がす</rt></ruby></span>
+<span class="term-en">Gas</span>
+<div class="desc">Gas piping system.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="HVACWorks">HVAC Works</h2><div class="card" data-term="空調換気設備 くうちょうかんきせつび HVAC Work">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>空調換気設備<rt>くうちょうかんきせつび</rt></ruby></span>
+<span class="term-en">HVAC Work</span>
+<div class="desc">Air conditioning, heating, and ventilation systems.</div>
+</div><div class="card" data-term="空調設備図 くうちょうせつびず HVAC Drawing">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>空調設備図<rt>くうちょうせつびず</rt></ruby></span>
+<span class="term-en">HVAC Drawing</span>
+<div class="desc">Drawings showing HVAC layout and ductwork.</div>
+</div><div class="card" data-term="ダクト だくと Duct">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>ダクト<rt>だくと</rt></ruby></span>
+<span class="term-en">Duct</span>
+<div class="desc">Conduit for air distribution; often the largest MEP element.</div>
+</div><div class="card" data-term="ダクト工事 だくとこうじ Duct Work">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>ダクト工事<rt>だくとこうじ</rt></ruby></span>
+<span class="term-en">Duct Work</span>
+<div class="desc">Installation of air ducts.</div>
+</div><div class="card" data-term="給気 きゅうき Supply Air">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>給気<rt>きゅうき</rt></ruby></span>
+<span class="term-en">Supply Air</span>
+<div class="desc">Air supplied into space (SA).</div>
+</div><div class="card" data-term="給気ダクト きゅうきだくと Supply Air Duct">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>給気ダクト<rt>きゅうきだくと</rt></ruby></span>
+<span class="term-en">Supply Air Duct</span>
+<div class="desc">Duct supplying conditioned air (SA).</div>
+</div><div class="card" data-term="還気 かんき Return Air">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>還気<rt>かんき</rt></ruby></span>
+<span class="term-en">Return Air</span>
+<div class="desc">Air returned to system (RA).</div>
+</div><div class="card" data-term="還気ダクト かんきだくと Return Air Duct">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>還気ダクト<rt>かんきだくと</rt></ruby></span>
+<span class="term-en">Return Air Duct</span>
+<div class="desc">Duct returning air to AHU (RA).</div>
+</div><div class="card" data-term="排気 はいき Exhaust Air">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>排気<rt>はいき</rt></ruby></span>
+<span class="term-en">Exhaust Air</span>
+<div class="desc">Air exhausted outside (EA).</div>
+</div><div class="card" data-term="排気ダクト はいきだくと Exhaust Duct">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>排気ダクト<rt>はいきだくと</rt></ruby></span>
+<span class="term-en">Exhaust Duct</span>
+<div class="desc">Duct exhausting air outside (EA).</div>
+</div><div class="card" data-term="外気 がいき Outside Air">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>外気<rt>がいき</rt></ruby></span>
+<span class="term-en">Outside Air</span>
+<div class="desc">Fresh air from outside (OA).</div>
+</div><div class="card" data-term="外気ダクト がいきだくと Outside Air Duct">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>外気ダクト<rt>がいきだくと</rt></ruby></span>
+<span class="term-en">Outside Air Duct</span>
+<div class="desc">Duct bringing fresh outside air (OA).</div>
+</div><div class="card" data-term="吹出口 ふきだしぐち Air Diffuser">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>吹出口<rt>ふきだしぐち</rt></ruby></span>
+<span class="term-en">Air Diffuser</span>
+<div class="desc">Outlet where conditioned air is supplied into room.</div>
+</div><div class="card" data-term="吸込口 すいこみぐち Return Grille">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>吸込口<rt>すいこみぐち</rt></ruby></span>
+<span class="term-en">Return Grille</span>
+<div class="desc">Inlet where air is drawn back into system.</div>
+</div><div class="card" data-term="ダンパー だんぱー Damper">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>ダンパー<rt>だんぱー</rt></ruby></span>
+<span class="term-en">Damper</span>
+<div class="desc">Device controlling airflow in ducts.</div>
+</div><div class="card" data-term="風量調節ダンパー ふうりょうちょうせつだんぱー Volume Damper">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>風量調節ダンパー<rt>ふうりょうちょうせつだんぱー</rt></ruby></span>
+<span class="term-en">Volume Damper</span>
+<div class="desc">Damper for adjusting air volume (VD).</div>
+</div><div class="card" data-term="防火ダンパー ぼうかだんぱー Fire Damper">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>防火ダンパー<rt>ぼうかだんぱー</rt></ruby></span>
+<span class="term-en">Fire Damper</span>
+<div class="desc">Damper that closes automatically during fire (FD).</div>
+</div><div class="card" data-term="排煙ダンパー はいえんだんぱー Smoke Damper">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>排煙ダンパー<rt>はいえんだんぱー</rt></ruby></span>
+<span class="term-en">Smoke Damper</span>
+<div class="desc">Damper for smoke exhaust systems (SMD).</div>
+</div><div class="card" data-term="換気 かんき Ventilation">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>換気<rt>かんき</rt></ruby></span>
+<span class="term-en">Ventilation</span>
+<div class="desc">Air circulation and exchange.</div>
+</div><div class="card" data-term="換気扇 かんきせん Ventilation Fan">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>換気扇<rt>かんきせん</rt></ruby></span>
+<span class="term-en">Ventilation Fan</span>
+<div class="desc">Fan for air circulation.</div>
+</div><div class="card" data-term="エアコン えあこん Air Conditioner">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>エアコン<rt>えあこん</rt></ruby></span>
+<span class="term-en">Air Conditioner</span>
+<div class="desc">Air conditioning unit.</div>
+</div><div class="card" data-term="点検口 てんけんぐち Access Panel">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>点検口<rt>てんけんぐち</rt></ruby></span>
+<span class="term-en">Access Panel</span>
+<div class="desc">Opening in ceiling for maintenance access.</div>
+</div><div class="card" data-term="天井内 てんじょうない Above Ceiling">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>天井内<rt>てんじょうない</rt></ruby></span>
+<span class="term-en">Above Ceiling</span>
+<div class="desc">Space above ceiling.</div>
+</div><div class="card" data-term="天井内スペース てんじょうないすぺーす Ceiling Plenum">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>天井内スペース<rt>てんじょうないすぺーす</rt></ruby></span>
+<span class="term-en">Ceiling Plenum</span>
+<div class="desc">Space above ceiling for MEP routing.</div>
+</div><div class="card" data-term="ふところ ふところ Clearance Space">
+<div class="cat-label">HVAC Works</div>
+<span class="term-jp"><ruby>ふところ<rt>ふところ</rt></ruby></span>
+<span class="term-en">Clearance Space</span>
+<div class="desc">Available space/depth in ceiling plenum for equipment.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="MEPCoordination">MEP Coordination</h2><div class="card" data-term="設備 せつび MEP Systems">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>設備<rt>せつび</rt></ruby></span>
+<span class="term-en">MEP Systems</span>
+<div class="desc">Mechanical, Electrical, and Plumbing systems.</div>
+</div><div class="card" data-term="設備図 せつびず MEP Drawing">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>設備図<rt>せつびず</rt></ruby></span>
+<span class="term-en">MEP Drawing</span>
+<div class="desc">Drawings for mechanical, electrical, and plumbing systems.</div>
+</div><div class="card" data-term="設備施工図 せつびせこうず MEP Shop Drawing">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>設備施工図<rt>せつびせこうず</rt></ruby></span>
+<span class="term-en">MEP Shop Drawing</span>
+<div class="desc">Detailed working drawings for MEP installation.</div>
+</div><div class="card" data-term="設備機器 せつびきき MEP Equipment">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>設備機器<rt>せつびきき</rt></ruby></span>
+<span class="term-en">MEP Equipment</span>
+<div class="desc">Mechanical and electrical equipment.</div>
+</div><div class="card" data-term="スリーブ すりーぶ Sleeve">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>スリーブ<rt>すりーぶ</rt></ruby></span>
+<span class="term-en">Sleeve</span>
+<div class="desc">Opening pre-made in structure for pipes/ducts to pass through.</div>
+</div><div class="card" data-term="スリーブ位置 すりーぶいち Sleeve Location">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>スリーブ位置<rt>すりーぶいち</rt></ruby></span>
+<span class="term-en">Sleeve Location</span>
+<div class="desc">Position of sleeves through structural elements.</div>
+</div><div class="card" data-term="干渉 かんしょう Interference">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>干渉<rt>かんしょう</rt></ruby></span>
+<span class="term-en">Interference</span>
+<div class="desc">Collision or conflict between building elements.</div>
+</div><div class="card" data-term="干渉問題 かんしょうもんだい Interference Problem">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>干渉問題<rt>かんしょうもんだい</rt></ruby></span>
+<span class="term-en">Interference Problem</span>
+<div class="desc">Conflicts between different systems or elements.</div>
+</div><div class="card" data-term="梁貫通 はりかんつう Beam Penetration">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>梁貫通<rt>はりかんつう</rt></ruby></span>
+<span class="term-en">Beam Penetration</span>
+<div class="desc">Opening through beam for MEP; must follow structural rules (within 1/3 depth, spacing 3x diameter).</div>
+</div><div class="card" data-term="貫通ルール かんつうるーる Penetration Rules">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>貫通ルール<rt>かんつうるーる</rt></ruby></span>
+<span class="term-en">Penetration Rules</span>
+<div class="desc">Rules for penetrations through structural elements.</div>
+</div><div class="card" data-term="整合 せいごう Consistency">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>整合<rt>せいごう</rt></ruby></span>
+<span class="term-en">Consistency</span>
+<div class="desc">Agreement between different drawings.</div>
+</div><div class="card" data-term="整合確認 せいごうかくにん Coordination Check">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>整合確認<rt>せいごうかくにん</rt></ruby></span>
+<span class="term-en">Coordination Check</span>
+<div class="desc">Checking consistency between different drawings and systems.</div>
+</div><div class="card" data-term="整合性 せいごうせい Consistency">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>整合性<rt>せいごうせい</rt></ruby></span>
+<span class="term-en">Consistency</span>
+<div class="desc">State of being consistent across drawings.</div>
+</div><div class="card" data-term="調整 ちょうせい Coordination">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>調整<rt>ちょうせい</rt></ruby></span>
+<span class="term-en">Coordination</span>
+<div class="desc">Coordinating different systems and trades.</div>
+</div><div class="card" data-term="天井裏 てんじょううら Above Ceiling">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>天井裏<rt>てんじょううら</rt></ruby></span>
+<span class="term-en">Above Ceiling</span>
+<div class="desc">Space above ceiling for MEP routing.</div>
+</div><div class="card" data-term="天井裏納まり てんじょううらおさまり Ceiling Space Coordination">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>天井裏納まり<rt>てんじょううらおさまり</rt></ruby></span>
+<span class="term-en">Ceiling Space Coordination</span>
+<div class="desc">Coordination of all systems in ceiling plenum.</div>
+</div><div class="card" data-term="配管スペース はいかんすぺーす Piping Space">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>配管スペース<rt>はいかんすぺーす</rt></ruby></span>
+<span class="term-en">Piping Space</span>
+<div class="desc">Space required for routing pipes.</div>
+</div><div class="card" data-term="スプリンクラー すぷりんくらー Sprinkler">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>スプリンクラー<rt>すぷりんくらー</rt></ruby></span>
+<span class="term-en">Sprinkler</span>
+<div class="desc">Automatic fire suppression system.</div>
+</div><div class="card" data-term="防災設備 ぼうさいせつび Fire Protection">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>防災設備<rt>ぼうさいせつび</rt></ruby></span>
+<span class="term-en">Fire Protection</span>
+<div class="desc">Fire prevention and safety systems.</div>
+</div><div class="card" data-term="意匠 いしょう Architecture">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>意匠<rt>いしょう</rt></ruby></span>
+<span class="term-en">Architecture</span>
+<div class="desc">Architectural design and drawings.</div>
+</div><div class="card" data-term="構造 こうぞう Structure">
+<div class="cat-label">MEP Coordination</div>
+<span class="term-jp"><ruby>構造<rt>こうぞう</rt></ruby></span>
+<span class="term-en">Structure</span>
+<div class="desc">Structural engineering and drawings.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="SpecializedWorks">Specialized Works</h2><div class="card" data-term="専門工事 せんもんこうじ Specialized Works">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>専門工事<rt>せんもんこうじ</rt></ruby></span>
+<span class="term-en">Specialized Works</span>
+<div class="desc">Work by specialized expert contractors.</div>
+</div><div class="card" data-term="外壁工事 がいへきこうじ Exterior Wall Works">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>外壁工事<rt>がいへきこうじ</rt></ruby></span>
+<span class="term-en">Exterior Wall Works</span>
+<div class="desc">External wall construction and finishing.</div>
+</div><div class="card" data-term="外壁タイル がいへきたいる Exterior Wall Tile">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>外壁タイル<rt>がいへきたいる</rt></ruby></span>
+<span class="term-en">Exterior Wall Tile</span>
+<div class="desc">Tiles for exterior wall finishing.</div>
+</div><div class="card" data-term="防水 ぼうすい Waterproofing">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>防水<rt>ぼうすい</rt></ruby></span>
+<span class="term-en">Waterproofing</span>
+<div class="desc">Water prevention treatment.</div>
+</div><div class="card" data-term="防水工事 ぼうすいこうじ Waterproofing Works">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>防水工事<rt>ぼうすいこうじ</rt></ruby></span>
+<span class="term-en">Waterproofing Works</span>
+<div class="desc">Work to prevent water penetration.</div>
+</div><div class="card" data-term="防水図 ぼうすいず Waterproofing Drawing">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>防水図<rt>ぼうすいず</rt></ruby></span>
+<span class="term-en">Waterproofing Drawing</span>
+<div class="desc">Detailed waterproofing drawings.</div>
+</div><div class="card" data-term="防水標準詳細図 ぼうすいひょうじゅんしょうさいず Standard Waterproofing Detail">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>防水標準詳細図<rt>ぼうすいひょうじゅんしょうさいず</rt></ruby></span>
+<span class="term-en">Standard Waterproofing Detail</span>
+<div class="desc">Standard details for waterproofing installation.</div>
+</div><div class="card" data-term="屋根工事 やねこうじ Roofing Works">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>屋根工事<rt>やねこうじ</rt></ruby></span>
+<span class="term-en">Roofing Works</span>
+<div class="desc">Roof construction and waterproofing.</div>
+</div><div class="card" data-term="屋上 おくじょう Rooftop">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>屋上<rt>おくじょう</rt></ruby></span>
+<span class="term-en">Rooftop</span>
+<div class="desc">Top surface of building requiring waterproofing.</div>
+</div><div class="card" data-term="屋上仕上げ おくじょうしあげ Rooftop Finishing">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>屋上仕上げ<rt>おくじょうしあげ</rt></ruby></span>
+<span class="term-en">Rooftop Finishing</span>
+<div class="desc">Rooftop surface finishing.</div>
+</div><div class="card" data-term="パラペット ぱらぺっと Parapet">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>パラペット<rt>ぱらぺっと</rt></ruby></span>
+<span class="term-en">Parapet</span>
+<div class="desc">Low protective wall at roof edge.</div>
+</div><div class="card" data-term="金物 かなもの Metal Work">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>金物<rt>かなもの</rt></ruby></span>
+<span class="term-en">Metal Work</span>
+<div class="desc">Metal components and hardware.</div>
+</div><div class="card" data-term="金物製作図 かなものせいさくず Metal Work Drawing">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>金物製作図<rt>かなものせいさくず</rt></ruby></span>
+<span class="term-en">Metal Work Drawing</span>
+<div class="desc">Fabrication drawings for metal works (handrails, copings, ladders).</div>
+</div><div class="card" data-term="手すり てすり Handrail">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>手すり<rt>てすり</rt></ruby></span>
+<span class="term-en">Handrail</span>
+<div class="desc">Safety railing (minimum 1100mm height per building code).</div>
+</div><div class="card" data-term="手すり高さ てすりたかさ Handrail Height">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>手すり高さ<rt>てすりたかさ</rt></ruby></span>
+<span class="term-en">Handrail Height</span>
+<div class="desc">Height of handrail (typically 1100mm minimum).</div>
+</div><div class="card" data-term="タラップ たらっぷ Ladder">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>タラップ<rt>たらっぷ</rt></ruby></span>
+<span class="term-en">Ladder</span>
+<div class="desc">Fixed ladder for accessing roofs and equipment.</div>
+</div><div class="card" data-term="アンカーボルト あんかーぼると Anchor Bolt">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>アンカーボルト<rt>あんかーぼると</rt></ruby></span>
+<span class="term-en">Anchor Bolt</span>
+<div class="desc">Bolt embedded in concrete for fastening metal work.</div>
+</div><div class="card" data-term="溶接 ようせつ Welding">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>溶接<rt>ようせつ</rt></ruby></span>
+<span class="term-en">Welding</span>
+<div class="desc">Joining metals by melting and fusion.</div>
+</div><div class="card" data-term="溶接記号 ようせつきごう Welding Symbol">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>溶接記号<rt>ようせつきごう</rt></ruby></span>
+<span class="term-en">Welding Symbol</span>
+<div class="desc">Symbols on drawings indicating welding type and method.</div>
+</div><div class="card" data-term="すみ肉溶接 すみにくようせつ Fillet Welding">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>すみ肉溶接<rt>すみにくようせつ</rt></ruby></span>
+<span class="term-en">Fillet Welding</span>
+<div class="desc">Common type of welding for corner joints.</div>
+</div><div class="card" data-term="便所 べんじょ Restroom">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>便所<rt>べんじょ</rt></ruby></span>
+<span class="term-en">Restroom</span>
+<div class="desc">Toilet room.</div>
+</div><div class="card" data-term="便所詳細図 べんじょしょうさいず Restroom Detail">
+<div class="cat-label">Specialized Works</div>
+<span class="term-jp"><ruby>便所詳細図<rt>べんじょしょうさいず</rt></ruby></span>
+<span class="term-en">Restroom Detail</span>
+<div class="desc">Detailed toilet room layout and fixture drawings.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="SiteManagement">Site Management</h2><div class="card" data-term="現場 げんば Construction Site">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>現場<rt>げんば</rt></ruby></span>
+<span class="term-en">Construction Site</span>
+<div class="desc">The construction site/field.</div>
+</div><div class="card" data-term="墨出し すみだし Layout Marking">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>墨出し<rt>すみだし</rt></ruby></span>
+<span class="term-en">Layout Marking</span>
+<div class="desc">Drawing full-scale reference lines on floors and walls at site.</div>
+</div><div class="card" data-term="床レベル ゆかれべる Floor Level">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>床レベル<rt>ゆかれべる</rt></ruby></span>
+<span class="term-en">Floor Level</span>
+<div class="desc">Height of finished floor surface (FL).</div>
+</div><div class="card" data-term="スラブレベル すらぶれべる Slab Level">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>スラブレベル<rt>すらぶれべる</rt></ruby></span>
+<span class="term-en">Slab Level</span>
+<div class="desc">Height of concrete floor top surface (SL).</div>
+</div><div class="card" data-term="天井高 てんじょうだか Ceiling Height">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>天井高<rt>てんじょうだか</rt></ruby></span>
+<span class="term-en">Ceiling Height</span>
+<div class="desc">Floor to ceiling height (CH).</div>
+</div><div class="card" data-term="基準レベル きじゅんれべる Reference Level">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>基準レベル<rt>きじゅんれべる</rt></ruby></span>
+<span class="term-en">Reference Level</span>
+<div class="desc">Standard height used as reference for all measurements.</div>
+</div><div class="card" data-term="養生 ようじょう Protection">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>養生<rt>ようじょう</rt></ruby></span>
+<span class="term-en">Protection</span>
+<div class="desc">Protecting construction areas or curing concrete.</div>
+</div><div class="card" data-term="水仕舞い みずじまい Waterproofing Detail">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>水仕舞い<rt>みずじまい</rt></ruby></span>
+<span class="term-en">Waterproofing Detail</span>
+<div class="desc">Treatment to prevent rainwater intrusion at junctions.</div>
+</div><div class="card" data-term="逃げ にげ Clearance">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>逃げ<rt>にげ</rt></ruby></span>
+<span class="term-en">Clearance</span>
+<div class="desc">Extra space allowed to compensate for construction errors and tolerances.</div>
+</div><div class="card" data-term="開口部 かいこうぶ Opening">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>開口部<rt>かいこうぶ</rt></ruby></span>
+<span class="term-en">Opening</span>
+<div class="desc">Openings in walls for doors, windows, etc.</div>
+</div><div class="card" data-term="ピッチ ぴっち Pitch">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>ピッチ<rt>ぴっち</rt></ruby></span>
+<span class="term-en">Pitch</span>
+<div class="desc">Regular spacing between elements (e.g., @200 = 200mm spacing).</div>
+</div><div class="card" data-term="間隔 かんかく Spacing">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>間隔<rt>かんかく</rt></ruby></span>
+<span class="term-en">Spacing</span>
+<div class="desc">Distance between elements.</div>
+</div><div class="card" data-term="符号 ふごう Symbol">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>符号<rt>ふごう</rt></ruby></span>
+<span class="term-en">Symbol</span>
+<div class="desc">Code or symbol identifying structural elements.</div>
+</div><div class="card" data-term="記号 きごう Symbol">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>記号<rt>きごう</rt></ruby></span>
+<span class="term-en">Symbol</span>
+<div class="desc">Symbol used on drawings.</div>
+</div><div class="card" data-term="朝礼 ちょうれい Morning Meeting">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>朝礼<rt>ちょうれい</rt></ruby></span>
+<span class="term-en">Morning Meeting</span>
+<div class="desc">Daily meeting to explain work plans, safety points.</div>
+</div><div class="card" data-term="検査 けんさ Inspection">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>検査<rt>けんさ</rt></ruby></span>
+<span class="term-en">Inspection</span>
+<div class="desc">Checking work quality against drawings.</div>
+</div><div class="card" data-term="承諾 しょうにん Approval">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>承諾<rt>しょうにん</rt></ruby></span>
+<span class="term-en">Approval</span>
+<div class="desc">Official approval from supervisor or authority.</div>
+</div><div class="card" data-term="監理者 かんりしゃ Construction Supervisor">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>監理者<rt>かんりしゃ</rt></ruby></span>
+<span class="term-en">Construction Supervisor</span>
+<div class="desc">Authorized person supervising construction quality.</div>
+</div><div class="card" data-term="工事監理者 こうじかんりしゃ Construction Supervisor">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>工事監理者<rt>こうじかんりしゃ</rt></ruby></span>
+<span class="term-en">Construction Supervisor</span>
+<div class="desc">Official supervisor verifying quality.</div>
+</div><div class="card" data-term="変更 へんこう Change">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>変更<rt>へんこう</rt></ruby></span>
+<span class="term-en">Change</span>
+<div class="desc">Modification to original plan.</div>
+</div><div class="card" data-term="変更管理 へんこうかんり Change Management">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>変更管理<rt>へんこうかんり</rt></ruby></span>
+<span class="term-en">Change Management</span>
+<div class="desc">Managing and documenting changes to drawings.</div>
+</div><div class="card" data-term="赤字 あかじ Red Markup">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>赤字<rt>あかじ</rt></ruby></span>
+<span class="term-en">Red Markup</span>
+<div class="desc">Marking changes on drawings in red ink.</div>
+</div><div class="card" data-term="青字 あおじ Blue Markup">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>青字<rt>あおじ</rt></ruby></span>
+<span class="term-en">Blue Markup</span>
+<div class="desc">Marking changes on drawings in blue ink.</div>
+</div><div class="card" data-term="部分詳細図 ぶぶんしょうさいず Partial Detail">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>部分詳細図<rt>ぶぶんしょうさいず</rt></ruby></span>
+<span class="term-en">Partial Detail</span>
+<div class="desc">Enlarged detail of specific area for clarification.</div>
+</div><div class="card" data-term="拡大図 かくだいず Enlarged Drawing">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>拡大図<rt>かくだいず</rt></ruby></span>
+<span class="term-en">Enlarged Drawing</span>
+<div class="desc">Drawing at larger scale showing details.</div>
+</div><div class="card" data-term="材料サンプル ざいりょうさんぷる Material Sample">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>材料サンプル<rt>ざいりょうさんぷる</rt></ruby></span>
+<span class="term-en">Material Sample</span>
+<div class="desc">Physical sample of finishing materials for approval.</div>
+</div><div class="card" data-term="実寸確認 じっすんかくにん Full-Scale Check">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>実寸確認<rt>じっすんかくにん</rt></ruby></span>
+<span class="term-en">Full-Scale Check</span>
+<div class="desc">Checking dimensions on actual site with real measurements.</div>
+</div><div class="card" data-term="写真撮影 しゃしんさつえい Photography">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>写真撮影<rt>しゃしんさつえい</rt></ruby></span>
+<span class="term-en">Photography</span>
+<div class="desc">Taking photos for documentation.</div>
+</div><div class="card" data-term="記録 きろく Record">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>記録<rt>きろく</rt></ruby></span>
+<span class="term-en">Record</span>
+<div class="desc">Documentation and recording.</div>
+</div><div class="card" data-term="職人 しょくにん Craftsman">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>職人<rt>しょくにん</rt></ruby></span>
+<span class="term-en">Craftsman</span>
+<div class="desc">Skilled construction worker.</div>
+</div><div class="card" data-term="作業内容 さぎょうないよう Work Content">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>作業内容<rt>さぎょうないよう</rt></ruby></span>
+<span class="term-en">Work Content</span>
+<div class="desc">Details of work to be performed.</div>
+</div><div class="card" data-term="危険箇所 きけんかしょ Hazardous Location">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>危険箇所<rt>きけんかしょ</rt></ruby></span>
+<span class="term-en">Hazardous Location</span>
+<div class="desc">Dangerous areas requiring caution.</div>
+</div><div class="card" data-term="施工精度 せこうせいど Construction Accuracy">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>施工精度<rt>せこうせいど</rt></ruby></span>
+<span class="term-en">Construction Accuracy</span>
+<div class="desc">Precision standard for construction work.</div>
+</div><div class="card" data-term="不具合 ふぐあい Defect">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>不具合<rt>ふぐあい</rt></ruby></span>
+<span class="term-en">Defect</span>
+<div class="desc">Problem or defect in construction.</div>
+</div><div class="card" data-term="搬入経路 はんにゅうけいろ Delivery Route">
+<div class="cat-label">Site Management</div>
+<span class="term-jp"><ruby>搬入経路<rt>はんにゅうけいろ</rt></ruby></span>
+<span class="term-en">Delivery Route</span>
+<div class="desc">Route for bringing equipment and materials to site.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="Materials">Materials</h2><div class="card" data-term="材料 ざいりょう Material">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>材料<rt>ざいりょう</rt></ruby></span>
+<span class="term-en">Material</span>
+<div class="desc">Construction materials.</div>
+</div><div class="card" data-term="コンクリート こんくりーと Concrete">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>コンクリート<rt>こんくりーと</rt></ruby></span>
+<span class="term-en">Concrete</span>
+<div class="desc">Mixture of cement, aggregate, and water for structure.</div>
+</div><div class="card" data-term="生コンクリート なまこんくりーと Ready-Mix Concrete">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>生コンクリート<rt>なまこんくりーと</rt></ruby></span>
+<span class="term-en">Ready-Mix Concrete</span>
+<div class="desc">Fresh concrete delivered from batching plant.</div>
+</div><div class="card" data-term="セメント せめんと Cement">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>セメント<rt>せめんと</rt></ruby></span>
+<span class="term-en">Cement</span>
+<div class="desc">Binding agent in concrete.</div>
+</div><div class="card" data-term="骨材 こつざい Aggregate">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>骨材<rt>こつざい</rt></ruby></span>
+<span class="term-en">Aggregate</span>
+<div class="desc">Sand and gravel in concrete.</div>
+</div><div class="card" data-term="鉄骨 てっこつ Steel Frame">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>鉄骨<rt>てっこつ</rt></ruby></span>
+<span class="term-en">Steel Frame</span>
+<div class="desc">Structural steel members.</div>
+</div><div class="card" data-term="鉄筋コンクリート てっきんこんくりーと Reinforced Concrete">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>鉄筋コンクリート<rt>てっきんこんくりーと</rt></ruby></span>
+<span class="term-en">Reinforced Concrete</span>
+<div class="desc">Concrete reinforced with rebar (RC).</div>
+</div><div class="card" data-term="鉄骨鉄筋コンクリート てっこつてっきんこんくりーと Steel Reinforced Concrete">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>鉄骨鉄筋コンクリート<rt>てっこつてっきんこんくりーと</rt></ruby></span>
+<span class="term-en">Steel Reinforced Concrete</span>
+<div class="desc">Concrete with both steel frame and rebar (SRC).</div>
+</div><div class="card" data-term="プレキャストコンクリート ぷれきゃすとこんくりーと Precast Concrete">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>プレキャストコンクリート<rt>ぷれきゃすとこんくりーと</rt></ruby></span>
+<span class="term-en">Precast Concrete</span>
+<div class="desc">Concrete elements manufactured off-site (PC).</div>
+</div><div class="card" data-term="石膏ボード せっこうぼーど Gypsum Board">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>石膏ボード<rt>せっこうぼーど</rt></ruby></span>
+<span class="term-en">Gypsum Board</span>
+<div class="desc">Plasterboard used for walls and ceilings.</div>
+</div><div class="card" data-term="岩綿吸音板 がんめんきゅうおんばん Rock Wool Board">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>岩綿吸音板<rt>がんめんきゅうおんばん</rt></ruby></span>
+<span class="term-en">Rock Wool Board</span>
+<div class="desc">Acoustic ceiling tiles made from mineral fiber.</div>
+</div><div class="card" data-term="ベニヤ板 べにやいた Plywood">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>ベニヤ板<rt>べにやいた</rt></ruby></span>
+<span class="term-en">Plywood</span>
+<div class="desc">Plywood panels used for formwork sheathing.</div>
+</div><div class="card" data-term="合板 ごうばん Plywood">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>合板<rt>ごうばん</rt></ruby></span>
+<span class="term-en">Plywood</span>
+<div class="desc">Laminated wood panels.</div>
+</div><div class="card" data-term="防水層 ぼうすいそう Waterproofing Layer">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>防水層<rt>ぼうすいそう</rt></ruby></span>
+<span class="term-en">Waterproofing Layer</span>
+<div class="desc">Layer preventing water penetration.</div>
+</div><div class="card" data-term="断熱材 だんねつざい Insulation">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>断熱材<rt>だんねつざい</rt></ruby></span>
+<span class="term-en">Insulation</span>
+<div class="desc">Material to prevent heat transfer.</div>
+</div><div class="card" data-term="仕上げ材 しあげざい Finishing Material">
+<div class="cat-label">Materials</div>
+<span class="term-jp"><ruby>仕上げ材<rt>しあげざい</rt></ruby></span>
+<span class="term-en">Finishing Material</span>
+<div class="desc">Final surface materials.</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="ScaleLines">Scale & Lines</h2><div class="card" data-term="縮尺 しゅくしゃく Scale">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>縮尺<rt>しゅくしゃく</rt></ruby></span>
+<span class="term-en">Scale</span>
+<div class="desc">Drawing ratio to actual size (1/100, 1/50, 1/30, 1/20, etc.). Example: 10mm on 1/100 drawing = 1000mm (1m) actual.</div>
+</div><div class="card" data-term="実寸 じっすん Actual Size">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>実寸<rt>じっすん</rt></ruby></span>
+<span class="term-en">Actual Size</span>
+<div class="desc">Real dimensions at full scale, not reduced.</div>
+</div><div class="card" data-term="寸法 すんぽう Dimension">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>寸法<rt>すんぽう</rt></ruby></span>
+<span class="term-en">Dimension</span>
+<div class="desc">Measurements shown on drawings in millimeters (mm).</div>
+</div><div class="card" data-term="寸法線 すんぽうせん Dimension Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>寸法線<rt>すんぽうせん</rt></ruby></span>
+<span class="term-en">Dimension Line</span>
+<div class="desc">Line with arrows indicating measurements on drawings.</div>
+</div><div class="card" data-term="ミリメートル みりめーとる Millimeter">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>ミリメートル<rt>みりめーとる</rt></ruby></span>
+<span class="term-en">Millimeter</span>
+<div class="desc">Standard unit for dimensions in Japanese construction (mm).</div>
+</div><div class="card" data-term="線種 せんしゅ Line Type">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>線種<rt>せんしゅ</rt></ruby></span>
+<span class="term-en">Line Type</span>
+<div class="desc">Different types of lines used on drawings.</div>
+</div><div class="card" data-term="実線 じっせん Solid Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>実線<rt>じっせん</rt></ruby></span>
+<span class="term-en">Solid Line</span>
+<div class="desc">Continuous line in different thicknesses (thick 0.35mm, medium 0.20mm, thin 0.10mm).</div>
+</div><div class="card" data-term="破線 はせん Dashed Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>破線<rt>はせん</rt></ruby></span>
+<span class="term-en">Dashed Line</span>
+<div class="desc">Line for hidden parts, temporary structures.</div>
+</div><div class="card" data-term="一点鎖線 いってんさせん Chain Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>一点鎖線<rt>いってんさせん</rt></ruby></span>
+<span class="term-en">Chain Line</span>
+<div class="desc">Line with alternating long and short dashes for grid lines or centerlines.</div>
+</div><div class="card" data-term="二点鎖線 にてんさせん Double-Dash Chain Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>二点鎖線<rt>にてんさせん</rt></ruby></span>
+<span class="term-en">Double-Dash Chain Line</span>
+<div class="desc">Line with two short dashes for special purposes.</div>
+</div><div class="card" data-term="太線 ふとせん Thick Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>太線<rt>ふとせん</rt></ruby></span>
+<span class="term-en">Thick Line</span>
+<div class="desc">Thick solid line (0.35mm) for building perimeter and cut sections.</div>
+</div><div class="card" data-term="中線 ちゅうせん Medium Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>中線<rt>ちゅうせん</rt></ruby></span>
+<span class="term-en">Medium Line</span>
+<div class="desc">Medium solid line (0.20mm) for structural sections, finishes, equipment.</div>
+</div><div class="card" data-term="細線 ほそせん Thin Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>細線<rt>ほそせん</rt></ruby></span>
+<span class="term-en">Thin Line</span>
+<div class="desc">Thin solid line (0.10mm) for visible edges, dimensions, hatching.</div>
+</div><div class="card" data-term="隠れ線 かくれせん Hidden Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>隠れ線<rt>かくれせん</rt></ruby></span>
+<span class="term-en">Hidden Line</span>
+<div class="desc">Dashed lines showing elements behind or concealed by surfaces.</div>
+</div><div class="card" data-term="中心線 ちゅうしんせん Center Line">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>中心線<rt>ちゅうしんせん</rt></ruby></span>
+<span class="term-en">Center Line</span>
+<div class="desc">Chain line showing axis or center of elements.</div>
+</div><div class="card" data-term="ハッチング はっちんぐ Hatching">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>ハッチング<rt>はっちんぐ</rt></ruby></span>
+<span class="term-en">Hatching</span>
+<div class="desc">Pattern of lines indicating cut sections or material types.</div>
+</div><div class="card" data-term="見えがかり みえがかり Visible Edge">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>見えがかり<rt>みえがかり</rt></ruby></span>
+<span class="term-en">Visible Edge</span>
+<div class="desc">Visible outline of objects.</div>
+</div><div class="card" data-term="線の太さ せんのふとさ Line Weight">
+<div class="cat-label">Scale & Lines</div>
+<span class="term-jp"><ruby>線の太さ<rt>せんのふとさ</rt></ruby></span>
+<span class="term-en">Line Weight</span>
+<div class="desc">Thickness of lines (0.10mm, 0.20mm, 0.35mm, etc.).</div>
+</div></div><div class="cat-section"><h2 class="cat-title" id="LegalStandards">Legal & Standards</h2><div class="card" data-term="建築基準法 けんちくきじゅんほう Building Standards Act">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>建築基準法<rt>けんちくきじゅんほう</rt></ruby></span>
+<span class="term-en">Building Standards Act</span>
+<div class="desc">Japanese building code and regulations.</div>
+</div><div class="card" data-term="労働安全衛生法 ろうどうあんぜんえいせいほう Industrial Safety Health Act">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>労働安全衛生法<rt>ろうどうあんぜんえいせいほう</rt></ruby></span>
+<span class="term-en">Industrial Safety Health Act</span>
+<div class="desc">Labor safety regulations requiring safe work plans.</div>
+</div><div class="card" data-term="建築工事標準仕様書 けんちくこうじひょうじゅんしようしょ Standard Specifications">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>建築工事標準仕様書<rt>けんちくこうじひょうじゅんしようしょ</rt></ruby></span>
+<span class="term-en">Standard Specifications</span>
+<div class="desc">Industry standard specifications by Architectural Institute of Japan (AIJ).</div>
+</div><div class="card" data-term="日本建築学会 にほんけんちくがっかい AIJ">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>日本建築学会<rt>にほんけんちくがっかい</rt></ruby></span>
+<span class="term-en">AIJ</span>
+<div class="desc">Architectural Institute of Japan.</div>
+</div><div class="card" data-term="耐荷重 たいかじゅう Load Capacity">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>耐荷重<rt>たいかじゅう</rt></ruby></span>
+<span class="term-en">Load Capacity</span>
+<div class="desc">Maximum load that can be supported.</div>
+</div><div class="card" data-term="耐荷重計算 たいかじゅうけいさん Load Calculation">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>耐荷重計算<rt>たいかじゅうけいさん</rt></ruby></span>
+<span class="term-en">Load Calculation</span>
+<div class="desc">Structural calculations for load capacity.</div>
+</div><div class="card" data-term="道路使用許可 どうろしようきょか Road Use Permit">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>道路使用許可<rt>どうろしようきょか</rt></ruby></span>
+<span class="term-en">Road Use Permit</span>
+<div class="desc">Permit for using public roads during construction.</div>
+</div><div class="card" data-term="届出 とどけで Notification">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>届出<rt>とどけで</rt></ruby></span>
+<span class="term-en">Notification</span>
+<div class="desc">Official notification to government authorities.</div>
+</div><div class="card" data-term="沿道掘削届 えんどうくっさくとどけ Roadside Excavation Notice">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>沿道掘削届<rt>えんどうくっさくとどけ</rt></ruby></span>
+<span class="term-en">Roadside Excavation Notice</span>
+<div class="desc">Notification for excavation near roads.</div>
+</div><div class="card" data-term="定期点検 ていきてんけん Periodic Inspection">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>定期点検<rt>ていきてんけん</rt></ruby></span>
+<span class="term-en">Periodic Inspection</span>
+<div class="desc">Regular required inspections.</div>
+</div><div class="card" data-term="義務 ぎむ Obligation">
+<div class="cat-label">Legal & Standards</div>
+<span class="term-jp"><ruby>義務<rt>ぎむ</rt></ruby></span>
+<span class="term-en">Obligation</span>
+<div class="desc">Required duty or obligation.</div>
+</div></div></div>
+<footer>
+<p><strong>建築施工図 完全版用語辞典</strong></p>
+<p style="margin-top:10px;font-size:0.85rem">Total: 13 Categories | 337 Technical Terms<br>Based on NARUKAWA Japanese Engineering Class</p>
+<p style="margin-top:15px">Produced by <strong>NL-DG co.,ltd.</strong> & <strong>NARUKAWA co.,ltd.</strong></p>
+<p style="margin-top:10px;font-size:0.8rem;color:#999">&copy; 2024-2025 NARUKAWA Japanese Engineering Class. All rights reserved.</p>
+</footer>
+<script>
+function search(){let v=document.getElementById('s').value.toLowerCase();let cards=document.querySelectorAll('.card');let secs=document.querySelectorAll('.cat-section');if(v===''){cards.forEach(c=>c.style.display='');secs.forEach(s=>s.style.display='');return}secs.forEach(sec=>{let sc=sec.querySelectorAll('.card');let vis=0;sc.forEach(c=>{let t=c.getAttribute('data-term').toLowerCase();let d=c.querySelector('.desc').textContent.toLowerCase();if(t.includes(v)||d.includes(v)){c.style.display='';vis++}else{c.style.display='none'}});sec.style.display=vis>0?'':'none'})}
+</script>
+</body>
+</html>
